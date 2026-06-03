@@ -1,0 +1,23 @@
+# QuizForge AI — Python Dependencies
+
+# Web Framework
+flask==3.0.3
+flask-cors==4.0.1
+werkzeug==3.0.3
+
+# Groq (LLM — question generation + Bloom's tagging)
+groq==0.9.0
+
+# Document Parsing
+pdfplumber==0.11.0
+PyMuPDF>=1.25.0
+python-docx==1.1.2
+
+# OCR (for scanned docs / images)
+pytesseract==0.3.13
+Pillow==10.3.0
+easyocr==1.7.1
+
+# Utilities
+python-dotenv==1.0.1
+gunicorn==22.0.0

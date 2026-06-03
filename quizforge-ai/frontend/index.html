@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizForge AI — Generate Quizzes from Documents</title>
+  <meta name="description" content="AI-powered quiz generation from uploaded documents. Upload PDFs, images, or text files and get structured quizzes aligned with Bloom's Taxonomy in 22+ languages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="logo-mark">Q</span>
+      <span class="logo-text">QuizForge <em>AI</em></span>
+    </div>
+    <div class="nav-links">
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#generate" class="nav-cta">Try it →</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-label">Bloom's Taxonomy · 22+ Languages · OCR-Powered</div>
+    <h1 class="hero-title">
+      Turn any document<br/>
+      into a <em>smart quiz</em><br/>
+      in seconds.
+    </h1>
+    <p class="hero-sub">Upload a PDF, image, or text file. QuizForge AI extracts the content, understands it, and generates structured questions aligned with Bloom's Taxonomy — from recall to critical thinking.</p>
+    <div class="hero-actions">
+      <a href="#generate" class="btn-primary">Generate a Quiz</a>
+      <a href="https://github.com/SannidhiSriram-06/quizforge-ai" target="_blank" class="btn-ghost">View on GitHub ↗</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge">📄 PDF & DOCX</span>
+      <span class="badge">🖼 OCR for Images</span>
+      <span class="badge">🌐 Multilingual</span>
+      <span class="badge">🧠 Bloom's Levels</span>
+      <span class="badge">🏛 Provisional Patent Filed</span>
+    </div>
+  </section>
+
+  <!-- BLOOM'S TAXONOMY STRIP -->
+  <section class="taxonomy-strip">
+    <div class="taxonomy-label">Bloom's Taxonomy Levels</div>
+    <div class="taxonomy-levels">
+      <div class="level l1"><span class="l-num">L1</span><span class="l-name">Remember</span></div>
+      <div class="level l2"><span class="l-num">L2</span><span class="l-name">Understand</span></div>
+      <div class="level l3"><span class="l-num">L3</span><span class="l-name">Apply</span></div>
+      <div class="level l4"><span class="l-num">L4</span><span class="l-name">Analyze</span></div>
+      <div class="level l5"><span class="l-num">L5</span><span class="l-name">Evaluate</span></div>
+      <div class="level l6"><span class="l-num">L6</span><span class="l-name">Create</span></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-header">
+      <div class="section-tag">Process</div>
+      <h2>How QuizForge Works</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-icon">📤</div>
+        <h3>Upload Document</h3>
+        <p>Upload any PDF, DOCX, TXT, or image file. Scanned documents are supported via OCR.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-icon">🔍</div>
+        <h3>Extract & Parse</h3>
+        <p>Text is extracted using PyMuPDF, pdfplumber, or Tesseract/EasyOCR for images.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-icon">🤖</div>
+        <h3>NLP Generation</h3>
+        <p>Groq-powered LLM generates context-aware questions at selected Bloom's Taxonomy levels.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-icon">✅</div>
+        <h3>Take the Quiz</h3>
+        <p>MCQs, True/False, and short-answer questions ready — in your preferred language.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <div class="section-tag">Capabilities</div>
+      <h2>Everything you need</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔎</div>
+        <h3>OCR Integration</h3>
+        <p>Tesseract + EasyOCR pipeline handles scanned PDFs, handwritten notes, and low-quality images.</p>
+      </div>
+      <div class="feature-card feature-card--accent">
+        <div class="feature-icon">🌐</div>
+        <h3>22+ Indian Languages</h3>
+        <p>Multilingual question generation via LLM prompting. Hindi, Telugu, Tamil, Kannada, and more.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧠</div>
+        <h3>Bloom's Taxonomy</h3>
+        <p>Questions automatically mapped to all 6 cognitive levels — not just rote recall.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Instant Scoring</h3>
+        <p>Submit answers and get instant results with score breakdown and correct answer highlights.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Fast Pipeline</h3>
+        <p>Document parsing, OCR extraction, and LLM-powered generation — from upload to quiz in seconds.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏛</div>
+        <h3>Patent-Filed</h3>
+        <p>Novel multilingual NLP generation approach — Provisional Patent filed with Indian Patent Office.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GENERATE (LIVE UI) -->
+  <section class="generate" id="generate">
+    <div class="section-header">
+      <div class="section-tag">Generate</div>
+      <h2>Generate a Quiz</h2>
+      <p class="section-sub">Upload a document and configure your quiz below.</p>
+    </div>
+
+    <div class="generator-layout">
+      <!-- Upload Panel -->
+      <div class="upload-panel">
+        <div class="upload-zone" id="uploadZone">
+          <div class="upload-icon">⬆</div>
+          <div class="upload-text">
+            <strong>Drop your file here</strong>
+            <span>PDF, DOCX, TXT, PNG, JPG — up to 10MB</span>
+          </div>
+          <input type="file" id="fileInput" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg" hidden />
+          <button class="btn-upload" id="browseBtn">Browse Files</button>
+        </div>
+        <div class="file-preview" id="filePreview" style="display:none;">
+          <div class="file-info">
+            <span class="file-icon">📄</span>
+            <span class="file-name" id="fileName"></span>
+            <button class="file-remove" id="removeFileBtn">✕</button>
+          </div>
+        </div>
+        <!-- Upload status message -->
+        <div class="upload-status" id="uploadStatus" style="display:none;"></div>
+      </div>
+
+      <!-- Config Panel -->
+      <div class="config-panel">
+        <div class="config-row">
+          <label>Number of Questions</label>
+          <div class="range-wrap">
+            <input type="range" id="numQuestions" min="5" max="30" value="10" />
+            <span class="range-val" id="numQVal">10</span>
+          </div>
+        </div>
+
+        <div class="config-row">
+          <label>Question Types</label>
+          <div class="checkbox-group">
+            <label class="cb-label"><input type="checkbox" value="mcq" checked /> MCQ</label>
+            <label class="cb-label"><input type="checkbox" value="tf" checked /> True / False</label>
+            <label class="cb-label"><input type="checkbox" value="sa" /> Short Answer</label>
+          </div>
+        </div>
+
+        <div class="config-row">
+          <label>Bloom's Level</label>
+          <select id="bloomLevel">
+            <option value="all">All Levels</option>
+            <option value="remember">L1 — Remember</option>
+            <option value="understand">L2 — Understand</option>
+            <option value="apply">L3 — Apply</option>
+            <option value="analyze">L4 — Analyze</option>
+            <option value="evaluate">L5 — Evaluate</option>
+            <option value="create">L6 — Create</option>
+          </select>
+        </div>
+
+        <div class="config-row">
+          <label>Output Language</label>
+          <select id="language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="te">Telugu</option>
+            <option value="ta">Tamil</option>
+            <option value="kn">Kannada</option>
+            <option value="ml">Malayalam</option>
+            <option value="mr">Marathi</option>
+            <option value="gu">Gujarati</option>
+            <option value="bn">Bengali</option>
+            <option value="pa">Punjabi</option>
+          </select>
+        </div>
+
+        <button class="btn-generate" id="generateBtn">
+          <span class="btn-text">Generate Quiz →</span>
+          <span class="btn-loading" style="display:none;">Generating…</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Quiz Output -->
+    <div class="quiz-output" id="quizOutput" style="display:none;">
+      <div class="quiz-header">
+        <h3>Generated Quiz</h3>
+        <div class="quiz-meta" id="quizMeta"></div>
+      </div>
+      <div class="questions-list" id="questionsList"></div>
+      <div class="quiz-actions">
+        <button class="btn-primary" id="submitAnswersBtn">Submit Answers</button>
+        <button class="btn-ghost" id="exportJsonBtn">Export JSON</button>
+        <button class="btn-ghost" id="newQuizBtn">New Quiz</button>
+      </div>
+      <div class="results-panel" id="resultsPanel" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech-stack">
+    <div class="section-header">
+      <div class="section-tag">Stack</div>
+      <h2>Built with</h2>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-item">Python 3.10</div>
+      <div class="tech-item">Flask</div>
+      <div class="tech-item">Groq (LLaMA 3.1)</div>
+      <div class="tech-item">Tesseract OCR</div>
+      <div class="tech-item">EasyOCR</div>
+      <div class="tech-item">PyMuPDF</div>
+      <div class="tech-item">pdfplumber</div>
+      <div class="tech-item">python-docx</div>
+      <div class="tech-item">JavaScript</div>
+      <div class="tech-item">HTML5 / CSS3</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="nav-logo">
+          <span class="logo-mark">Q</span>
+          <span class="logo-text">QuizForge <em>AI</em></span>
+        </div>
+        <p>AI-powered quiz generation from documents.<br/>Provisional Patent filed · Indian Patent Office.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="https://github.com/SannidhiSriram-06/quizforge-ai" target="_blank">GitHub</a>
+          <a href="https://linkedin.com/in/sannidhi-sriram/" target="_blank">LinkedIn</a>
+          <a href="docs/patent-note.md">Patent Note</a>
+        </div>
+        <p class="footer-copy">Built by Sannidhi Sriram · LPU CSE '27</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
